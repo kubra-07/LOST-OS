@@ -1,0 +1,132 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #050a05;
+    color: #39ff14;
+    font-family: 'Share Tech Mono', monospace;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+#boot-screen {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background:
+        radial-gradient(ellipse at center, #102010 0%, #050a05 75%);
+}
+
+.boot-content {
+    width: 100%;
+    max-width: 600px;
+    border: 2px solid #39ff14;
+    padding: 35px 25px;
+    text-align: center;
+    box-shadow: 0 0 25px #39ff1450,
+                inset 0 0 20px #39ff1415;
+}
+
+h1 {
+    font-size: clamp(42px, 12vw, 76px);
+    letter-spacing: 8px;
+    text-shadow: 0 0 15px #39ff14;
+}
+
+.subtitle {
+    letter-spacing: 6px;
+    margin-top: 8px;
+    color: #a5ff9b;
+}
+
+.terminal-text {
+    text-align: left;
+    margin: 45px auto 25px;
+    line-height: 2.2;
+    font-size: 14px;
+}
+
+.terminal-text p::before {
+    content: "> ";
+    color: #a5ff9b;
+}
+
+.loading-bar {
+    height: 12px;
+    border: 1px solid #39ff14;
+    margin: 25px 0 15px;
+}
+
+.loading-progress {
+    height: 100%;
+    width: 75%;
+    background: #39ff14;
+    box-shadow: 0 0 12px #39ff14;
+}
+
+.loading-message {
+    font-size: 12px;
+    margin-bottom: 30px;
+    animation: blink 1s infinite;
+}
+
+#start-button {
+    background: transparent;
+    color: #39ff14;
+    border: 1px solid #39ff14;
+    padding: 14px 28px;
+    font-family: inherit;
+    font-size: 16px;
+    cursor: pointer;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+#start-button:hover {
+    background: #39ff14;
+    color: #050a05;
+    box-shadow: 0 0 20px #39ff14;
+}
+
+@keyframes blink {
+    50% {
+        opacity: 0.35;
+    }
+}
+
+@media (max-width: 480px) {
+    .boot-content {
+        padding: 25px 15px;
+    }
+
+    .terminal-text {
+        font-size: 12px;
+    }
+}
+
+#desktop-window input {
+    display: block;
+    width: 100%;
+    min-height: 45px;
+    margin: 15px 0;
+    font-size: 16px;
+}
+
+#desktop-window button {
+    display: block;
+    width: 100%;
+    min-height: 48px;
+    margin: 12px 0;
+    font-size: 15px;
+    touch-action: manipulation;
+    position: relative;
+    z-index: 5;
+}
